@@ -16,7 +16,7 @@ import os
 import numpy as np
 from matplotlib.colors import LinearSegmentedColormap
 
-# Цвета для графиков — подобрал пару сочетающихся оттенков
+# Цвета для графиков
 my_palette = ["#7FB5FF", "#66DEB5", "#F9A870", "#FA80A4"]
 
 # Градиент для тепловых карт
